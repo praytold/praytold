@@ -20,4 +20,4 @@ jackal ٭ cicada
 it he ;; 16yo
   
 <p align="center">
-wip wip wip wip wip
+${\textsf{\color{#727677}wip wip wip wip wip}}$
