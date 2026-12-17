@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=praytold&label= +꩜+ &color=8699ff"/>
+    </h3>
 
-<!--
-**praytold/praytold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+" strength doesnt mean what you once thought it to。"
 
-Here are some ideas to get you started:
+<p align="center">
+<img src="https://64.media.tumblr.com/5373ea9e8a5777b987113033bb4f9664/0c91b70a60d25622-c8/s1280x1920/c361340906b66d6d332e069778dead5b73620da4.pnj"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<img align="right" width="500" height="500" src="https://i.postimg.cc/pTFvwfPN/Untitled505-20261217041217.png"/>
+</p>
+
+<p align="center">
+jackal ٭ cicada
+
+<p align="center">
+it he ;; 16yo
+  
+<p align="center">
+wip wip wip wip wip
