@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img align="right" width="500" height="500" src="https://i.postimg.cc/pTFvwfPN/Untitled505-20261217041217.png"/>
+<img align="right" width="500" src="https://i.postimg.cc/pTFvwfPN/Untitled505-20261217041217.png"/>
 </p>
 
 <p align="center">
