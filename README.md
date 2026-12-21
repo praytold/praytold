@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=praytold&label= +MAGENTA꩜PLACENTA+ &color=9f4137"/> <img src="https://komarev.com/ghpvc/?username=praytold&label= +MAGENTA꩜PLACENTA+ &color=9f4137"/> <img src="https://komarev.com/ghpvc/?username=praytold&label= +MAGENTA꩜PLACENTA+ &color=9f4137"/>
+<img src="https://komarev.com/ghpvc/?username=praytold&label= +RUBBER꩜DUCK+ &color=9f4137"/> <img src="https://komarev.com/ghpvc/?username=praytold&label= +CALL꩜ME+ &color=9f4137"/> <img src="https://komarev.com/ghpvc/?username=praytold&label= +THE꩜SQUEEZER+ &color=9f4137"/>
     </h3>
 
 <p align="center">
