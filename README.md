@@ -31,4 +31,4 @@ ${\textsf{\color{#e8d7c7}" why did i get blocked jaaackk "}}$
 ${\textsf{\color{#e8d7c7}@ 001 :　　my partners dont like u or i dont like u}}$
 
 <p align="center">
-${\textsf{\color{#e8d7c7}@ 002 :　　u r bigoted or i am aware ur a harmful person}}$
+${\textsf{\color{#e8d7c7}u r bigoted or i am aware ur a harmful person　　: 002 @}}$
